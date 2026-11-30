@@ -18,7 +18,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #fffdf5;
     color: #333;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 img {
@@ -29,6 +29,7 @@ img {
 #topnav {
     background-color: #173f35;
     padding: 12px 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 #topnav img {
@@ -45,9 +46,11 @@ img {
 #topnav .nav-link {
     color: white;
     margin: 0 8px;
+    transition: color 0.2s ease;
 }
 
-#topnav .nav-link:hover {
+#topnav .nav-link:hover,
+#topnav .nav-link.active {
     color: #ffc107;
 }
 
@@ -56,63 +59,90 @@ img {
     border-color: #ffc107;
     color: #173f35;
     font-weight: bold;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+#topnav .btn:hover {
+    background-color: #e0a800;
+    border-color: #e0a800;
+    color: #173f35;
+    transform: translateY(-2px);
 }
 
 /* COURSES */
 #courses {
-    padding-top: 30px;
-    padding-bottom: 40px;
+    padding: 35px 0 45px;
 }
 
 .courses_title {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
 }
 
 .courses_title h1 {
     color: #173f35;
-    font-size: 36px;
+    font-size: 38px;
     font-weight: bold;
 }
 
+/* COURSE CARDS */
 .courses_content {
     background-color: white;
     border: 1px solid #e5dfcf;
     border-left: 5px solid #173f35;
-    border-radius: 10px;
-    padding: 25px;
-    margin-bottom: 25px;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
 }
 
-.courses_content h2,
 .courses_content h3 {
     color: #173f35;
-    margin-bottom: 10px;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.courses_content h5 {
+    color: #b38b2e;
+    font-size: 17px;
+    font-weight: bold;
 }
 
 .courses_content p {
-    line-height: 1.7;
-    margin-bottom: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
 }
 
 .courses_content img {
+    display: block;
     width: 100%;
-    max-height: 250px;
+    max-height: 350px;
     object-fit: cover;
-    border-radius: 8px;
+    border-radius: 10px;
+    margin-top: 15px;
 }
 
 /* RESPONSIVE */
 @media (max-width: 768px) {
     .courses_title h1 {
-        font-size: 28px;
+        font-size: 30px;
+    }
+
+    .courses_content {
+        padding: 25px;
+    }
+
+    .courses_content h3 {
+        font-size: 23px;
     }
 }
 
 @media (max-width: 480px) {
     #topnav {
-        padding: 10px;
+        padding: 10px 15px;
     }
 
     #topnav img {
@@ -121,11 +151,23 @@ img {
     }
 
     .courses_title h1 {
-        font-size: 24px;
+        font-size: 26px;
     }
 
     .courses_content {
         padding: 18px;
+    }
+
+    .courses_content h3 {
+        font-size: 21px;
+    }
+
+    .courses_content p {
+        font-size: 15px;
+    }
+
+    .courses_content img {
+        max-height: 230px;
     }
 }
 </style>
@@ -199,7 +241,7 @@ img {
                 <p>The Casa Program encourages sensory exploration, independence, and learning. It aims to develop the transformation of children from ages 3 to 5 while consciously and willingly learning from their school environment. This is where students form their personalities and develop their will and intelligence.</p>
     
                 <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8048edd1-98cc-42df-b46b-905a84cd33dc/CASA+PROGRAM+5+-+18+copy.jpg?format=2500w" alt="Casa photo">
-            </div> <!--You can put da img anywhere or remove it-->
+            </div>
     
             <br><br>
             <div id="Primary_Grade_School">
