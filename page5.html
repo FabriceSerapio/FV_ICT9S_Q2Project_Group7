@@ -18,7 +18,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #fffdf5;
     color: #333;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 img {
@@ -29,6 +29,7 @@ img {
 #topnav {
     background-color: #173f35;
     padding: 12px 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 #topnav img {
@@ -45,9 +46,11 @@ img {
 #topnav .nav-link {
     color: white;
     margin: 0 8px;
+    transition: color 0.2s ease;
 }
 
-#topnav .nav-link:hover {
+#topnav .nav-link:hover,
+#topnav .nav-link.active {
     color: #ffc107;
 }
 
@@ -56,18 +59,22 @@ img {
     border-color: #ffc107;
     color: #173f35;
     font-weight: bold;
+    border-radius: 6px;
+    transition: 0.2s ease;
 }
 
 #topnav .btn:hover {
     background-color: #e0a800;
+    border-color: #e0a800;
     color: #173f35;
+    transform: translateY(-2px);
 }
 
 /* STUDENTS SECTION */
 #students {
     text-align: center;
     max-width: 850px;
-    margin: 35px auto 30px;
+    margin: 40px auto 30px;
     padding: 20px;
 }
 
@@ -100,11 +107,11 @@ img {
 #member2,
 #member3 {
     background-color: white;
-    padding: 25px;
+    padding: 28px;
     text-align: center;
     border-radius: 12px;
     border: 1px solid #e5dfcf;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
     height: 100%;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -114,7 +121,7 @@ img {
 #member2:hover,
 #member3:hover {
     transform: translateY(-5px);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
 }
 
 /* MEMBER PHOTOS */
@@ -132,13 +139,13 @@ img {
     color: #173f35;
     font-size: 21px;
     font-weight: bold;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
 }
 
 /* MEMBER DESCRIPTIONS */
 #members p {
     font-size: 15px;
-    line-height: 1.7;
+    line-height: 1.8;
     color: #555;
     text-align: center;
     margin-bottom: 0;
@@ -271,7 +278,7 @@ img {
           <img class="rounded-circle" src="https://i.postimg.cc/wjYpkQJy/Screenshot-2026-09-29-at-6-21-02-PM.png" alt="member2 photo">
     
           <h5>Zoe Mardelle Perez</h5>
-          <p>Contributed in making the general website design through the use of CSS, and assisted with fixing layout bugs across the site. Through her improvements on the website's design, visual layout, and user experience, she allowed the website to maintain responsive with a polished, visually-appealing look.</p>
+          <p>Contributed in making the general website design through the use of CSS, and assisted with fixing layout bugs across the site. Through her improvements on the website's design, visual layout, and user experience, she allowed the website to maintain responsive with a polished, visually-apealling look.</p>
     </div>
     
     <div id="member3">
